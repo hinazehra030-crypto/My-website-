@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>For Karishma 💖</title>
+
+<style>
+body{
+  margin:0;
+  padding:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  background:linear-gradient(135deg,#ff758c,#ff7eb3,#ffb199);
+  font-family:'Segoe UI',sans-serif;
+  overflow:hidden;
+}
+
+/* Floating Hearts */
+.heart{
+  position:absolute;
+  color:white;
+  font-size:20px;
+  animation:float 6s linear infinite;
+  opacity:0.7;
+}
+
+@keyframes float{
+  0%{transform:translateY(100vh) scale(0.5);}
+  100%{transform:translateY(-10vh) scale(1.5);}
+}
+
+/* Card */
+.card{
+  background:rgba(255,255,255,0.2);
+  backdrop-filter:blur(12px);
+  padding:40px;
+  border-radius:25px;
+  text-align:center;
+  color:white;
+  width:340px;
+  box-shadow:0 0 40px rgba(255,255,255,0.6);
+  animation:fadeIn 2s ease-in-out;
+}
+
+h1{
+  font-size:26px;
+  margin-bottom:15px;
+  text-shadow:0 0 15px white;
+}
+
+.name{
+  font-size:22px;
+  font-weight:bold;
+  text-shadow:0 0 20px yellow;
+}
+
+p{
+  font-size:16px;
+  line-height:1.6;
+}
+
+.signature{
+  margin-top:20px;
+  font-size:18px;
+  font-weight:bold;
+  opacity:0;
+  animation:show 3s forwards;
+  animation-delay:3s;
+}
+
+@keyframes fadeIn{
+  from{opacity:0; transform:translateY(40px);}
+  to{opacity:1; transform:translateY(0);}
+}
+
+@keyframes show{
+  to{opacity:1;}
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Floating Hearts -->
+<div class="heart" style="left:10%;">💖</div>
+<div class="heart" style="left:30%; animation-delay:2s;">💗</div>
+<div class="heart" style="left:50%; animation-delay:4s;">💓</div>
+<div class="heart" style="left:70%; animation-delay:1s;">💞</div>
+<div class="heart" style="left:85%; animation-delay:3s;">💘</div>
+
+<div class="card">
+  <h1>To The Most Beautiful Soul 💕</h1>
+  
+  <div class="name">Karishma (Kash) 💖</div>
+  
+  <p>
+    No matter how you feel today,  
+    please remember you are precious.  
+    Your smile is rare, your heart is pure,  
+    and this world is brighter because of you.  
+    Take care of yourself… you truly matter to me.
+  </p>
+  
+  <div class="signature">Forever Yours – Aly 💙</div>
+</div>
+
+</body>
+</html>
